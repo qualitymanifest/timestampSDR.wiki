@@ -1,0 +1,6 @@
+- Start up GQRX, configure your frequency and other settings, and click the play button in the upper left
+- Select the `UDP` button in the audio panel
+- GQRX network options (found under the `...` button in the audio panel) must match the `host` and `port` specified for timestampSDR. If using the timestampSDR default network options:
+	- **Linux** default settings should work automatically
+	- **Windows and MacOS** users may have to manually change the host network value on GQRX from `localhost` to `127.0.0.1`
+- Refer back to [the main README](https://github.com/qualitymanifest/timestampSDR) to start up timestampSDR
