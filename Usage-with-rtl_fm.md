@@ -9,7 +9,7 @@ Note that the standard rtl_fm is **not** compatible, because it does not zero-pa
 - Test out the audio quality on a known frequency (Here's a NOAA weather frequency for example): `rtl_fm -E pad -f 162.55M -s 48k | aplay -r 48000 -f S16_LE`
     - **NOTE:** rtl_fm settings have a lot of configuration options, and you can probably do a lot better than this - read the [rtl_fm docs](http://kmkeen.com/rtl-demod-guide/index.html). Particularly important:
         - `-E pad` is necessary for usage with timestampSDR
-        - Sample rate provided to timestampSDR must be 48kHz (`-s 48k`, or `-s <whatever> -r 48k` to resample)
+        - Sample rate provided to timestampSDR must be 48kHz (`-s 48k`, or `-s <input sample rate> -r 48k` to resample)
         - You will generally need to set the `-l` squelch option.
 - Once you have that working, `ctrl+c` that process and start it again, this time redirecting the output to the UDP port that timestampSDR will be using: `rtl_fm -E pad -f 162.55M -s 48k > /dev/udp/127.0.0.1/7355`
 - Refer back to [the main README](https://github.com/qualitymanifest/timestampSDR) to start up timestampSDR
